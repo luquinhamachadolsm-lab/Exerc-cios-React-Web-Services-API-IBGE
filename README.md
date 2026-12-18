@@ -7,3 +7,6 @@ Exercícios com React Hooks
 - **Nome com setTimeout** Exibe todos os itens cadastrados.
 - **Lista com setInterval** Exibe um item específico a partir de seu índice.
 - **Estados brasileiros listados com a API do IBGE**
+
+Disponível em 
+reactapiibge.netlify.app
